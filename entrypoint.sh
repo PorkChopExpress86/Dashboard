@@ -14,6 +14,9 @@ cat > /etc/cron.d/scraper-cron <<'EOF'
 # Run the lunch menu scraper daily at 10 PM (Central Time)
 0 22 * * * root cd /work && /usr/local/bin/python /work/scripts/scrape_weekly_menu.py >> /var/log/cron.log 2>&1
 
+# Send school lunch menu email at 6:30 AM on weekdays (Central Time)
+30 6 * * 1-5 root cd /work && /usr/local/bin/python /work/scripts/send_lunch_email.py >> /var/log/cron.log 2>&1
+
 EOF
 chmod 0644 /etc/cron.d/scraper-cron
 

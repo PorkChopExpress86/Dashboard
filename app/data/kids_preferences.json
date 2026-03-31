@@ -1,0 +1,30 @@
+{
+  "children": [
+    {
+      "name": "Parker",
+      "liked_items": [
+        "pizza",
+        "burger",
+        "cheeseburger",
+        "chicken nuggets",
+        "mac and cheese",
+        "taco",
+        "hot dog",
+        "corn dog"
+      ],
+      "cannot_eat": []
+    },
+    {
+      "name": "Kylee",
+      "liked_items": [
+        "pizza",
+        "pasta",
+        "taco",
+        "grilled cheese",
+        "chicken nuggets",
+        "mac and cheese"
+      ],
+      "cannot_eat": []
+    }
+  ]
+}

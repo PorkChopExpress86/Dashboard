@@ -33,6 +33,8 @@ services:
       - ./:/work:rw
     depends_on:
       - selenium
+    env_file:
+      - .env
     environment:
       - SELENIUM_REMOTE_URL=http://selenium:4444
       - TZ=America/Chicago
